@@ -21,6 +21,7 @@ ZIP entpacken und mit „1 Zuerst lesen“ anfangen. Windows meckert beim Instal
 - Jede Datei wird geprüft. Haken dran heißt: ist angekommen
 - WLAN weg? Danach geht es einfach weiter
 - „Alle neuen“ nimmt nur, was noch nicht am PC ist
+- Auf Wunsch gehen neue Bilder aus einem Ordner ganz von selbst rüber, einmal einschalten reicht
 
 ## Fürs Forum
 
